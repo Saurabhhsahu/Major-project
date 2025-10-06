@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "user": "John Doe",
+    "type": "Flood",
+    "location": "Ludhiana, India",
+    "timestamp": "2025-10-05T10:30:00Z",
+    "description": "Severe flooding near Sutlej River due to heavy rainfall. Roads submerged, requesting immediate assistance.",
+    "images": [
+      "https://i.natgeofe.com/k/7d906c71-1105-4048-b32b-a55b1b04e3bc/OG_Floods_KIDS_0922_2x1.jpg",
+      "https://fortune.com/img-assets/wp-content/uploads/2024/09/AP24274762446843-e1727732974143.jpg?w=1440&q=75"
+    ],
+    "status": "Verified",
+    "urgency": "High"
+  },
+  {
+    "id": 2,
+    "user": "Jane Smith",
+    "type": "Earthquake",
+    "location": "Kathmandu, Nepal",
+    "timestamp": "2025-10-04T15:45:00Z",
+    "description": "Minor structural damages reported in residential areas after a 5.2 magnitude earthquake. No casualties.",
+    "images": [
+      "https://media.gettyimages.com/id/2206657754/photo/people-stand-past-the-debris-of-a-collapsed-building-in-mandalay-on-march-28-after-an.jpg?s=612x612&w=gi&k=20&c=ffkFiFxpGLK2NnLb0FR-tm29j_K6DTR84qO8q3QAZ6A="
+    ],
+    "status": "Pending",
+    "urgency": "Medium"
+  },
+  {
+    "id": 3,
+    "user": "Alex Johnson",
+    "type": "Wildfire",
+    "location": "Sydney, Australia",
+    "timestamp": "2025-10-03T08:20:00Z",
+    "description": "Wildfire spreading rapidly in the northern outskirts. Smoke is causing visibility issues on the main highway.",
+    "images": [
+      "https://images.unsplash.com/photo-1599387737238-3395d677a288?q=80&w=800",
+      "https://images.unsplash.com/photo-1562215226-5b8d28a5a413?q=80&w=800"
+    ],
+    "status": "Resolved",
+    "urgency": "High"
+  },
+  {
+    "id": 4,
+    "user": "Priya Sharma",
+    "type": "Flood",
+    "location": "Mumbai, India",
+    "timestamp": "2025-10-05T14:00:00Z",
+    "description": "Waterlogging in low-lying areas after monsoon downpour. Public transport affected.",
+    "images": [
+      "https://fortune.com/img-assets/wp-content/uploads/2024/09/AP24274762446843-e1727732974143.jpg?w=1440&q=75"
+    ],
+    "status": "Verified",
+    "urgency": "Medium"
+  },
+  {
+    "id": 5,
+    "user": "Kenji Tanaka",
+    "type": "Building Collapse",
+    "location": "Tokyo, Japan",
+    "timestamp": "2025-10-02T23:10:00Z",
+    "description": "Partial collapse of an old commercial building. Rescue teams are on site.",
+    "images": [
+      "https://images.unsplash.com/photo-1543329864-84d4127565c5?q=80&w=800"
+    ],
+    "status": "Resolved",
+    "urgency": "Critical"
+  }
+]
